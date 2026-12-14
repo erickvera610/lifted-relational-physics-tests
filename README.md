@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174865.svg)](https://doi.org/10.5281/zenodo.25174865)
 
-Code, preregistrations and results for the article "Image-plane relational physics tests confound perspective with physics: a lifted, studentized test with conformal calibration, validated in simulation" by Erik José Vera Mercado and Johann Alexander Vera Mercado, submitted to *Computer Vision and Image Understanding*. The article text is not part of this repository.
+Code, preregistrations and results for the article "Image-plane relational physics tests confound perspective with physics: a lifted, studentized test with conformal calibration, validated in simulation" by Erik Jose Vera Mercado and Johann Vera, submitted to *Computer Vision and Image Understanding*. The article text is not part of this repository.
 
 The per-video measurements (`cviu/datos_<seed>.npz`, six files, about 91 MB) are not in this repository. They are in the companion dataset on Zenodo, https://doi.org/10.5281/zenodo.25174731, which also holds a copy of everything here.
 
@@ -14,6 +14,7 @@ The per-video measurements (`cviu/datos_<seed>.npz`, six files, about 91 MB) are
 - `cviu/metodo_v2.py`: the final test (v2).
 - `cviu/analisis_cviu.py`, `cviu/analisis_r7.py`: confirmatory analyses of rounds 6 and 7.
 - `cviu/diagnostico_deg.py`, `cviu/diagnostico2.py`, `cviu/diagnostico3.py`: exploratory diagnosis on the development replicate (seed 5026) that led to v2.
+- `cviu/diagnostico_colas_r7.py`: heavy-tail diagnostic of the depth error in round 7 (Section 6.3 of the article): `python diagnostico_colas_r7.py datos_8026.npz datos_9026.npz datos_10026.npz`.
 - `cviu/figuras_cviu.py`: figures of the article.
 - `cviu/resultados/`, `cviu/resultados_r7/`: metrics per replicate, ablations, sensitivity, instrument noise and per-video statistics.
 - `cviu/revision/`: preregistrations of rounds 6 and 7 and the SHA-256 fingerprints of code and preregistrations recorded before data generation. Check them with `sha256sum -c` from `cviu/`.
@@ -45,11 +46,11 @@ Code and data: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 Please cite the version archived on Zenodo:
 
-> Vera Mercado, E. J., & Vera Mercado, J. A. (2026). *Lifted, studentized relational physics tests for generated video: code, preregistrations and results* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25174865
+> Vera Mercado, E. J., & Vera, J. (2026). *Lifted, studentized relational physics tests for generated video: code, preregistrations and results* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25174865
 
 ```bibtex
 @software{vera_mercado_2026_25174865,
-  author    = {Vera Mercado, Erik José and Vera Mercado, Johann Alexander},
+  author    = {Vera Mercado, Erik Jose and Vera, Johann},
   title     = {{Lifted, studentized relational physics tests for generated video: code, preregistrations and results}},
   year      = {2026},
   publisher = {Zenodo},
