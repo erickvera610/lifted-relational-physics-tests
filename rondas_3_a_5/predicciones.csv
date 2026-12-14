@@ -1,0 +1,18 @@
+prediccion,ronda,enunciado,resultado,cumplida
+P1,3,Pendiente de la ley de perspectiva cercana a 1,"0.990 [0.977, 1.002] (ronda 5)",sí
+P2,3,"Píxeles: FPR de transferencia > 0,30",P-fit 0.977; P-end 0.947,sí
+P3,3,"3D con tamaño por área: FPR de transferencia ≤ 0,10",0.240,no
+P4,3,AUROC libre: 3D > píxeles,0.871 frente a 0.583,sí
+P5,3,"Camuflaje: píxeles cerca de alfa; 3D ≥ 0,8 con kappa 1,67",píxeles 0.00; 3D 1.00,sí
+P6,3,Controlado: píxeles con potencia ≥ 3D,AUROC 1.000 frente a 0.952,sí
+P7,3,Sesgo residual con pendiente (1 - gamma)/2,γ=0.75: 0.126 vs 0.125; γ=0.5: 0.249 vs 0.250; γ=0.25: 0.370 vs 0.375; γ=0.0: 0.486 vs 0.500,sí
+P8,4,"3D con eje menor: FPR de transferencia ≤ 0,10",0.250,no
+P9,4,"3D con eje menor: AUROC libre ≥ 0,95 y ≥ P-corr",0.787 frente a 0.934,no
+P10,4,"3D con eje menor: camuflaje ≥ 0,8 en los cuatro kappa","0.40, 0.10, 0.00, 0.36",no
+P11,4,"Réplica: píxeles > 0,30 y área > 0,10 en transferencia",píxeles 0.953; área 0.250,sí
+P12,4,"Studentizada: FPR de transferencia ≤ 0,10",0.090,sí
+P13,5,"Propuesta: FPR de transferencia ≤ 0,10","0.063 [0.041, 0.097]",sí
+P14,5,"Propuesta: AUROC libre ≥ 0,95 y ≥ P-corr","0.968 [0.954, 0.981] frente a 0.927",sí
+P15,5,"Propuesta: camuflaje ≥ 0,8 en los cuatro kappa","1.00, 1.00, 1.00, 1.00",sí
+P16,5,"Propuesta: AUROC controlado ≥ 0,95","0.999 [0.998, 1.000]",sí
+P17,5,"Réplica: píxeles con FPR de transferencia > 0,30",P-fit 0.960; P-end 0.950,sí

@@ -1,0 +1,4 @@
+ab6349edc395f70370c5e64a7eabaab96e70adb8a9a571406ea71a04e6eaa8a5  metodo_v2.py
+255588cff9c2ca8ab2d32e511349d5f71723af64821fdf66dc58c52863b18133  experimento_cviu.py
+79b41ea699d0b0be29fe7e027f36a5aa1d75c2af785a31256a27afd2ead8e51e  revision/preregistro_ronda7.md
+Mon Dec 14 02:13:16 UTC 2026

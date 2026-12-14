@@ -1,0 +1,3 @@
+255588cff9c2ca8ab2d32e511349d5f71723af64821fdf66dc58c52863b18133  experimento_cviu.py
+a5c223aa658b1f753685e6e7b3f94464ad1e7d68c4464f62cf6465d98a1a461a  revision/preregistro_ronda6.md
+Mon Dec 14 01:52:37 UTC 2026

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Lifted, studentized relational physics tests for generated video: code, preregistrations and results"
+authors:
+  - family-names: "Vera Mercado"
+    given-names: "Erik José"
+    orcid: "https://orcid.org/0000-0002-7725-3546"
+    affiliation: "Indiana University Indianapolis"
+  - family-names: "Vera Mercado"
+    given-names: "Johann Alexander"
+    orcid: "https://orcid.org/0000-0001-9594-5960"
+    affiliation: "Marian University"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-14"
+repository-code: "https://github.com/erickvera610/lifted-relational-physics-tests"

@@ -1,0 +1,7 @@
+metodo,fpr_transferencia,fpr_mismo_dominio,auroc_libre,deteccion_camuflaje
+"Principia (extremos, píxeles)",0.95,0.05333333333333334,0.5675222222222223,0.0
+Píxeles (ajuste cuadrático),0.96,0.05,0.5862,0.0
+Corrección de primer orden,0.92,0.07,0.9265444444444444,1.0
+3D sin studentizar,0.15333333333333332,0.023333333333333334,0.8338666666666666,0.185
+3D studentizada (propuesta),0.06333333333333334,0.03666666666666667,0.9679,1.0
+Oráculo 3D,0.0,0.0,1.0,1.0

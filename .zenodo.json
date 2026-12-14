@@ -1,0 +1,28 @@
+{
+ "title": "Lifted, studentized relational physics tests for generated video: code, preregistrations and results",
+ "upload_type": "software",
+ "description": "Code, preregistrations (with SHA-256 fingerprints recorded before data generation) and results of a preregistered simulation study of relational physics tests for video. Image-plane tests are compared with a lifted, studentized test with conformal calibration. The per-video measurements are in the companion dataset, https://doi.org/10.5281/zenodo.25174731. Supplementary material for an article submitted to Computer Vision and Image Understanding.",
+ "creators": [
+  {
+   "name": "Vera Mercado, Erik José",
+   "affiliation": "Indiana University Indianapolis",
+   "orcid": "0000-0002-7725-3546"
+  },
+  {
+   "name": "Vera Mercado, Johann Alexander",
+   "affiliation": "Marian University",
+   "orcid": "0000-0001-9594-5960"
+  }
+ ],
+ "keywords": [
+  "video generation",
+  "physics evaluation",
+  "relational tests",
+  "monocular depth",
+  "conformal calibration",
+  "preregistration"
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "version": "1.0.0"
+}
