@@ -14,3 +14,11 @@ license: CC-BY-4.0
 version: "1.0.0"
 date-released: "2026-12-14"
 repository-code: "https://github.com/erickvera610/lifted-relational-physics-tests"
+doi: "10.5281/zenodo.25174865"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25174864"
+    description: "All versions on Zenodo; resolves to the latest version"
+  - type: doi
+    value: "10.5281/zenodo.25174731"
+    description: "Companion dataset with the per-video measurements"

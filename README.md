@@ -1,5 +1,7 @@
 # Lifted, studentized relational physics tests for generated video: code, preregistrations and results
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174865.svg)](https://doi.org/10.5281/zenodo.25174865)
+
 Code, preregistrations and results for the article "Image-plane relational physics tests confound perspective with physics: a lifted, studentized test with conformal calibration, validated in simulation" by Erik José Vera Mercado and Johann Alexander Vera Mercado, submitted to *Computer Vision and Image Understanding*. The article text is not part of this repository.
 
 The per-video measurements (`cviu/datos_<seed>.npz`, six files, about 91 MB) are not in this repository. They are in the companion dataset on Zenodo, https://doi.org/10.5281/zenodo.25174731, which also holds a copy of everything here.
@@ -38,3 +40,23 @@ To rerun the analyses without regenerating the data, download the six `.npz` fil
 ## License
 
 Code and data: Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+## How to cite
+
+Please cite the version archived on Zenodo:
+
+> Vera Mercado, E. J., & Vera Mercado, J. A. (2026). *Lifted, studentized relational physics tests for generated video: code, preregistrations and results* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25174865
+
+```bibtex
+@software{vera_mercado_2026_25174865,
+  author    = {Vera Mercado, Erik José and Vera Mercado, Johann Alexander},
+  title     = {{Lifted, studentized relational physics tests for generated video: code, preregistrations and results}},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.25174865},
+  url       = {https://doi.org/10.5281/zenodo.25174865}
+}
+```
+
+The DOI [10.5281/zenodo.25174864](https://doi.org/10.5281/zenodo.25174864) refers to all versions and always resolves to the latest one. The per-video measurements are cited through the dataset DOI, https://doi.org/10.5281/zenodo.25174731. `CITATION.cff` holds the same information for the "Cite this repository" button of GitHub.
